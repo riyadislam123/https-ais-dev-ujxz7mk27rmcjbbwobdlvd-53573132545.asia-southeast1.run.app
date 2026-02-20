@@ -1,0 +1,5 @@
+{
+  "name": "ValidMYCard - Credit Card Utility",
+  "description": "A professional tool for generating and validating credit card numbers using the Luhn algorithm. Supports Visa, Mastercard, Amex, and more.",
+  "requestFramePermissions": []
+}
